@@ -1,7 +1,6 @@
 The Tags package provides the model for tags and endpoints for accessing them as well as the methods for adding them to a database.
 It consists of:
-###
-Tag class 
+### Tag class 
 ***
 model for tags.
 ###
