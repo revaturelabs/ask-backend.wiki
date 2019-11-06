@@ -1,4 +1,4 @@
-The Response package provides the model for tags and endpoints for accessing them as well as the methods for adding them to a database. It consists of:
+The Response package provides the model for reponses and endpoints for accessing them as well as the methods for adding them to a database. It consists of:
 
 ### Response class
 ***
