@@ -1,6 +1,6 @@
  The Question package provides a model for questions and endpoints to access them as well as methods to insert new data to the database. It consists of: Question class- model for questions this also includes join table for associated question tags. 
 
-### QuestionConflictExeption 
+### QuestionConflictException 
 ***
 An exception intended to be thrown when database integrity is compromised. 
 
