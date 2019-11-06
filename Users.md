@@ -1,0 +1,1 @@
+The users object is the object that has an ID, username, password.
